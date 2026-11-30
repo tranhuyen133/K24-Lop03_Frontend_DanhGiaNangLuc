@@ -77,3 +77,15 @@ a.btn { text-decoration: none; color: inherit; }
 .dialog-backdrop { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.4); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 50; }
 .dialog { background: #fff; border-radius: 8px; padding: 20px; width: 100%; max-width: 380px; }
 .dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+
+/* ===== Mục 4.3 ===== */
+.filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.filter-search { flex: 1 1 240px; padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font: inherit; background: #fff; }
+.filter-select { flex: 0 1 190px; padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font: inherit; background: #fff; }
+
+.pagination { display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 16px; }
+.page-current { font-weight: 600; color: #374151; }
+
+@media (max-width: 767px) {
+  .filter-search, .filter-select { flex: 1 1 100%; }
+}
