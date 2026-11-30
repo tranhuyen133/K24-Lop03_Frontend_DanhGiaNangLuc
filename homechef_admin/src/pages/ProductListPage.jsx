@@ -1,4 +1,4 @@
-import { products } from '../data/sample';
+import products from '../data/sample';
 import ProductTable from '../components/ProductTable';
 
 export default function ProductListPage() {
